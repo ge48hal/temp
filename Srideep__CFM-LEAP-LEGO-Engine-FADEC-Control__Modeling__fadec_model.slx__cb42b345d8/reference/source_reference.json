@@ -1,0 +1,21 @@
+﻿{
+    "source_url":  "https://github.com/Srideep/CFM-LEAP-LEGO-Engine-FADEC-Control",
+    "clone_url":  "https://github.com/Srideep/CFM-LEAP-LEGO-Engine-FADEC-Control.git",
+    "full_name":  "Srideep/CFM-LEAP-LEGO-Engine-FADEC-Control",
+    "default_branch":  "master",
+    "license":  "",
+    "downloaded_at":  "2026-05-17T18:22:12Z",
+    "local_source_root":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\Srideep__CFM-LEAP-LEGO-Engine-FADEC-Control",
+    "original_model_path":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\Srideep__CFM-LEAP-LEGO-Engine-FADEC-Control\\Modeling\\fadec_model.slx",
+    "original_codegen_output":  "C:\\Users\\jerrypark\\hspmodels\\cg\\0ad9e9fbab77\\aurix_tc4x_ppu_ert",
+    "slbuild_success":  "0",
+    "generated_code":  "1",
+    "code_file_count":  17,
+    "metadata_file_count":  14,
+    "ppu_marker_count":  6,
+    "metaware_marker_count":  50,
+    "o3_marker_count":  0,
+    "vector_marker_count":  56,
+    "error_id":  "",
+    "message":  "Error using codertarget.model.validateTopModelAndRefModel | Top model fadec_model has more than one reference model. When top model\u0027s processing unit is not \u0027NONE\u0027, only one reference model can be used in the top model."
+}

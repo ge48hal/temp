@@ -1,0 +1,21 @@
+﻿{
+    "source_url":  "https://github.com/basilus00/Battery_Management_System-BMS-commincation-integration",
+    "clone_url":  "https://github.com/basilus00/Battery_Management_System-BMS-commincation-integration.git",
+    "full_name":  "basilus00/Battery_Management_System-BMS-commincation-integration",
+    "default_branch":  "main",
+    "license":  "",
+    "downloaded_at":  "2026-05-17T18:04:46Z",
+    "local_source_root":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\basilus00__Battery_Management_System-BMS-commincation-integration",
+    "original_model_path":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\basilus00__Battery_Management_System-BMS-commincation-integration\\Final_CAN_Work\\CANRXcommunicationunit_1.slx",
+    "original_codegen_output":  "C:\\Users\\jerrypark\\hspmodels\\cg\\c5fa6327f299\\aurix_tc4x_ppu_ert",
+    "slbuild_success":  "1",
+    "generated_code":  "1",
+    "code_file_count":  9,
+    "metadata_file_count":  7,
+    "ppu_marker_count":  9,
+    "metaware_marker_count":  25,
+    "o3_marker_count":  0,
+    "vector_marker_count":  28,
+    "error_id":  "",
+    "message":  ""
+}

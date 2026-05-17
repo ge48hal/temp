@@ -1,0 +1,495 @@
+CompiledModel {
+  Name			  "Car9"
+  OrigName		  "Car9"
+  PrmModelName		  SLDataModelName(Car9)
+  IsPreCodeGenPhase	  1
+  ModelReferenceTargetType "NONE"
+  HasSimStructVars	  0
+  MaxNumSignalsSupportedInFromWorkspaceBlock 100
+  DataTypes {
+    DataTypeDefaults {
+      RecordType	      "DataType"
+    }
+    ElementsDefaults {
+      RecordType	      "DataTypeElements"
+    }
+    NumDataTypes	    17
+    DataType {
+      Id		      0
+      RecordIdx		      [0]
+    }
+    DataType {
+      Id		      1
+      RecordIdx		      [1]
+    }
+    DataType {
+      Id		      2
+      RecordIdx		      [2]
+    }
+    DataType {
+      Id		      3
+      RecordIdx		      [3]
+    }
+    DataType {
+      Id		      4
+      RecordIdx		      [4]
+    }
+    DataType {
+      Id		      5
+      RecordIdx		      [5]
+    }
+    DataType {
+      Id		      6
+      RecordIdx		      [6]
+    }
+    DataType {
+      Id		      7
+      RecordIdx		      [7]
+    }
+    DataType {
+      Id		      8
+      RecordIdx		      [8]
+    }
+    DataType {
+      Id		      9
+      RecordIdx		      [9]
+    }
+    DataType {
+      Id		      10
+      RecordIdx		      [10]
+    }
+    DataType {
+      Id		      11
+      RecordIdx		      [11]
+    }
+    DataType {
+      Id		      12
+      RecordIdx		      [12]
+    }
+    DataType {
+      Id		      13
+      RecordIdx		      [13]
+    }
+    DataType {
+      Id		      14
+      RecordIdx		      [14]
+    }
+    DataType {
+      Id		      15
+      RecordIdx		      [15]
+    }
+    DataType {
+      Id		      16
+      RecordIdx		      [16]
+    }
+  }
+  Solver		  FixedStepDiscrete
+  SolverType		  FixedStep
+  StartTime		  0.0
+  StopTime		  rtInf
+  Subsystem {
+    Name		    "<Root>/Subsystem"
+  }
+  Subsystem {
+    Name		    "<S1>/Accleration and Break"
+  }
+  Subsystem {
+    Name		    "<S1>/Engine"
+  }
+  Subsystem {
+    Name		    "<S1>/Gear Box"
+  }
+  Subsystem {
+    Name		    "<S1>/Steering and indicator "
+  }
+  Subsystem {
+    Name		    "<S5>/MATLAB Function"
+  }
+  ExprCommentInfoDefaults {
+    SysIdxList		    []
+    BlkIdxList		    []
+    PortIdxList		    []
+  }
+  ExprCommentSrcIdxDefaults {
+    SysIdx		    -1
+    BlkIdx		    -1
+    PortIdx		    -1
+  }
+  BlockDefaults {
+    UserDefinedRWork	    0
+    UserDefinedIWork	    0
+    UserDefinedPWork	    0
+    NumRWorkDefines	    -1
+    NumIWorkDefines	    -1
+    NumPWorkDefines	    -1
+    RecordType		    "Block"
+    InMask		    no
+    ExecuteBlockFcns	    1
+    UseTLC		    0
+    AccessesDataThatPreservesDims 0
+    DeletedInIR		    0
+    AlgebraicLoopId	    0
+    PortBasedSampleTimes    no
+    ContStates		    [0,0,0]
+    ModeVector		    [0,-1]
+    RWork		    [0,-1]
+    IWork		    [0,-1]
+    PWork		    [0,-1]
+    DiscStates		    [0,-1]
+    MassMatrixPr	    [0,-1]
+    NumDWork		    0
+    NumNonsampledZCs	    0
+    ZCEvents		    [0,0]
+    NumBlkZcRecs	    0
+    RollRegions		    []
+    RollRegionTypes	    []
+    NumDataInputPorts	    0
+    NumControlInputPorts    0
+    NumDataOutputPorts	    1
+    Parameters		    [0,0]
+    Description		    []
+    PolySpaceStartComment   []
+    PolySpaceEndComment	    []
+    ReducedBlocksConnected  []
+    HaveBlockComment	    0
+    InFixptMode		    0
+    GrSrc		    [-1, -1]
+    NeedOutputsFcnInMdlStart 0
+    AsyncSfcn		    0
+    TriggeredBlockConstantSampleTimePorts []
+    HasSymbolicDims	    0
+    OutputBlockFcnIdx	    -1
+    HasLocalSolver	    no
+    LocalSolverInputCompensationMode 0
+    LocalSolverOutputCompensationMode 0
+  }
+  NumSystems		  2
+  tSS_LONG		  -2147483648
+  tSS_ULONG		  -2147483645
+  tSS_LONG_LONG		  -2147483644
+  tSS_ULONG_LONG	  -2147483643
+  tSS_VOID		  -2147483647
+  tSS_SIZET		  -2147483646
+  tSS_UINTEGER		  -2147483642
+  tSS_CHAR		  -2147483641
+  tSS_UCHAR		  -2147483640
+  tSS_TIME		  -2147483639
+  tSS_DOUBLE		  0
+  tSS_SINGLE		  1
+  tSS_INT8		  2
+  tSS_UINT8		  3
+  tSS_INT16		  4
+  tSS_UINT16		  5
+  tSS_INT32		  6
+  tSS_UINT32		  7
+  tSS_BOOLEAN		  8
+  tSS_FCN_CALL		  9
+  tSS_INTEGER		  10
+  tSS_POINTER		  11
+  tSS_ACTION		  12
+  tSS_TIMER_UINT32_PAIR	  13
+  tSS_INVALID_DATA_TYPE_ID -10
+  BlockHierarchyMap {
+    Subsystem {
+      Name		      "<Root>"
+      Block {
+	Name			"<Root>/Subsystem"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Alalog input car steering wheel "
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Analog Input car acceleration paddle"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Analog Input car break paddle"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Analog Input car gears"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Digital Input car Key"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Digital Input hand break paddle"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/multi Digital input Indicator"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<Root>/Subsystem"
+      Block {
+	Name			"<S1>/Accleration and Break"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Engine"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Gear Box"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Steering and indicator "
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Accleration and Break"
+      Block {
+	Name			"<S2>/Constant2"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S2>/forward max speed"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S2>/min torq for break"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Engine"
+      Block {
+	Name			"<S3>/Constant4"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S3>/Constant5"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S3>/max speed for hand brack"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S3>/Gain1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S3>/Switch1"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Gear Box"
+      Block {
+	Name			"<S4>/BackwardSpeed"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S4>/Constant"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S4>/Constant1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S4>/ForwardSpeed"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S4>/Neutral"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Steering and indicator "
+      Block {
+	Name			"<S5>/MATLAB Function"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S5>/Gain"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S5>/Memory"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S5>/Delay"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S5>/MATLAB Function"
+    }
+  }
+  DWorkDefaults {
+    RecordType		    "BlockDWork"
+  }
+  ParameterDefaults {
+    RecordType		    "BlockParameter"
+    Tunable		    no
+  }
+  DataInputPortDefaults {
+    RecordType		    "DataInputPort"
+  }
+  DataOutputPortDefaults {
+    RecordType		    "DataOutputPort"
+  }
+  SampleTimeDefaults {
+    NonInlinedModelWideEvent -1
+  }
+  SampleTime {
+    TID			    0
+  }
+  ModelIsLinearlyImplicit no
+  GenUtilsSrcInSharedLocation 0
+  SystemDefaults {
+    CurrentTID		    -1
+  }
+  System {
+    SystemIdx		    0
+    Name		    "<S5>/MATLAB Function"
+    Type		    "atomic"
+    FileNameOwnerIdx	    1
+    SystemNamespaceFlag	    0
+    SysName		    "S6"
+    NumBlocks		    1
+    UserData {
+    }
+    Block {
+      Type		      "S-Function"
+      Name		      "<S6>/ SFunction "
+      TLCBlockSID	      "Car9:278::34"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 0]
+      BlockIdx		      [0, 0, 0]
+      ExecuteBlockFcns	      0
+      ParamSettings {
+	FunctionName		stateflow
+	FunctionType		"C-MEX"
+	Inlined			yes
+      }
+      UserData {
+      }
+    }
+  }
+  System {
+    SystemIdx		    1
+    Name		    "<Root>"
+    Type		    "root"
+    FileNameOwnerIdx	    1
+    SystemNamespaceFlag	    0
+    SysName		    ""
+    NumBlocks		    3
+    UserData {
+    }
+    Block {
+      Type		      Constant
+      Name		      "<Root>/Alalog input car steering wheel "
+      TLCBlockSID	      "Car9:195"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [1, 0]
+      BlockIdx		      [1, 1, 0]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[1, 0, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[1, 0, 0]
+	Value			[100.0]
+	String			"100"
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+    Block {
+      Type		      Constant
+      Name		      "<Root>/multi Digital input Indicator"
+      TLCBlockSID	      "Car9:367"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [1, 1]
+      BlockIdx		      [1, 1, 1]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[1, 1, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[1, 1, 0]
+	Value			[-1.0]
+	String			"-1"
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+    Block {
+      Type		      SubSystem
+      Name		      "<S5>/MATLAB Function"
+      TLCBlockSID	      "Car9:278"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [1, 2]
+      BlockIdx		      [1, 0, 2]
+      ExecuteBlockFcns	      0
+      SubsystemParamSettings {
+	SystemIdx		0
+      }
+      NeedElapseTime	      0
+      UserData {
+      }
+    }
+  }
+  UserData {
+  }
+}

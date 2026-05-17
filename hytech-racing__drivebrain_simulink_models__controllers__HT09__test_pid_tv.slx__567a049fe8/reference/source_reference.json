@@ -1,0 +1,21 @@
+﻿{
+    "source_url":  "https://github.com/hytech-racing/drivebrain_simulink_models",
+    "clone_url":  "https://github.com/hytech-racing/drivebrain_simulink_models.git",
+    "full_name":  "hytech-racing/drivebrain_simulink_models",
+    "default_branch":  "master",
+    "license":  "",
+    "downloaded_at":  "2026-05-17T18:03:05Z",
+    "local_source_root":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\hytech-racing__drivebrain_simulink_models",
+    "original_model_path":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\hytech-racing__drivebrain_simulink_models\\controllers\\HT09\\test_pid_tv.slx",
+    "original_codegen_output":  "C:\\Users\\jerrypark\\hspmodels\\cg\\eb62d9fcd2ae\\aurix_tc4x_ppu_ert",
+    "slbuild_success":  "1",
+    "generated_code":  "1",
+    "code_file_count":  10,
+    "metadata_file_count":  7,
+    "ppu_marker_count":  9,
+    "metaware_marker_count":  25,
+    "o3_marker_count":  0,
+    "vector_marker_count":  28,
+    "error_id":  "",
+    "message":  ""
+}

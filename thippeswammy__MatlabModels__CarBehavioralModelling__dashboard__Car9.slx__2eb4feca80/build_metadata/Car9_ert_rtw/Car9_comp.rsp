@@ -1,0 +1,38 @@
+-IC:/Users/jerrypark/hspmodels/cg/de20efc8bc2c/aurix_tc4x_ppu_ert
+-IC:/Users/jerrypark/hspmodels/cg/de20efc8bc2c/aurix_tc4x_ppu_ert/Car9_ert_rtw
+-I"C:/Program Files/MATLAB/R2026a/extern/include"
+-I"C:/Program Files/MATLAB/R2026a/simulink/include"
+-I"C:/Program Files/MATLAB/R2026a/rtw/c/src"
+-I"C:/Program Files/MATLAB/R2026a/rtw/c/src/ext_mode/common"
+-I"C:/Program Files/MATLAB/R2026a/rtw/c/ert"
+-IC:/ProgramData/MATLAB/SupportPackages/R2026aPrerelease/toolbox/shared/supportpackages/aurix_target/tc4xppu/include
+-ITC4DA/Src/Libraries/iLLD/TC4DA
+-ITC4DA/Src/Libraries/iLLD/TC4DA/ArcEV
+-ITC4DA/Src/Libraries/iLLD/TC4DA/ArcEV/Cpu/Std
+-ITC4DA/Src/Libraries/iLLD/TC4DA/ArcEV/Ppu/Std
+-IC:/ProgramData/MATLAB/SupportPackages/R2026aPrerelease/toolbox/shared/supportpackages/aurix_target/tc4xx/include
+-ITC4DA/Src/Libraries/Infra/Sfr/TC4DA/_Reg
+-IC:/ProgramData/MATLAB/SupportPackages/R2026aPrerelease/toolbox/shared/supportpackages/aurix_target/include
+-IC:/ProgramData/MATLAB/SupportPackages/R2026aPrerelease/toolbox/shared/supportpackages/aurix_target/tc4xx/include/TC4Dx
+-IC:/ProgramData/MATLAB/SupportPackages/R2026aPrerelease/toolbox/shared/supportpackages/aurix_target/tc4xx/include/TC4Dx/Ssw
+-ITC4DA/Src/Libraries/Infra/Platform
+-ITC4DA/Src/Libraries/Infra/Platform/ArcEV
+-ITC4DA/Src/Libraries/Infra/Platform/ArcEV/Compilers
+-ITC4DA/Src/Libraries/iLLD/TC4DA/Tricore
+-ITC4DA/Src/Libraries/iLLD/TC4DA/Tricore/Cpu
+-ITC4DA/Src/Libraries/iLLD/TC4DA/Tricore/Cpu/Std
+-ITC4DA/Src/Libraries/iLLD/TC4DA/Tricore/_Impl
+-ITC4DA/Src/Libraries/iLLD/TC4DA/CpuGeneric/Ap
+-ITC4DA/Src/Libraries/iLLD/TC4DA/CpuGeneric
+-ITC4DA/Src/Libraries/iLLD/TC4DA/CpuGeneric/Src/Std
+-ITC4DA/Src/Libraries/iLLD/TC4DA/CpuGeneric/Clock/Std
+-ITC4DA/Src/Libraries/Service/CpuGeneric
+-ITC4DA/Src/Libraries/Service/CpuGeneric/_Utilities
+-ITC4DA/Src/Libraries/iLLD/TC4DA/CpuGeneric/_Impl
+-ITC4DA/Src/Libraries/Infra/Ipc/Common
+-IC:/ProgramData/MATLAB/SupportPackages/R2026aPrerelease/toolbox/shared/supportpackages/aurix_target/tc4xppu/include/ArcEV/Ppu/Std
+-Ispeed/drivers/hal/include
+-Ispeed/drivers/hal/include/arc
+-ITC4DA/Src/Libraries/iLLD/TC4DA/CpuGeneric/Port/Std
+-IC:/ProgramData/MATLAB/SupportPackages/R2026aPrerelease/toolbox/target/shared/synopsys_metaware/include
+-IC:/ProgramData/MATLAB/SupportPackages/R2026aPrerelease/toolbox/target/shared/synopsys_metaware/src

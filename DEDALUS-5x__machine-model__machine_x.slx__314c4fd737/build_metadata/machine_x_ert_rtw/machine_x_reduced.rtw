@@ -1,0 +1,469 @@
+CompiledModel {
+  Name			  "machine_x"
+  OrigName		  "machine_x"
+  PrmModelName		  SLDataModelName(machine_x)
+  IsPreCodeGenPhase	  1
+  ModelReferenceTargetType "NONE"
+  HasSimStructVars	  0
+  MaxNumSignalsSupportedInFromWorkspaceBlock 100
+  ExternalInputs {
+    ExternalInputDefaults {
+      RecordType	      "ExternalInput"
+    }
+    NumExternalInputs	    1
+    ExternalInput {
+      ExternalInputIdx	      0
+      RecordIdx		      [0]
+    }
+  }
+  ExternalOutputs {
+    ExternalOutputDefaults {
+      RecordType	      "ExternalOutput"
+    }
+    NumExternalOutputs	    2
+    ExternalOutput {
+      ExternalOutputIdx	      0
+      RecordIdx		      [0]
+    }
+    ExternalOutput {
+      ExternalOutputIdx	      1
+      RecordIdx		      [1]
+    }
+  }
+  DataTypes {
+    DataTypeDefaults {
+      RecordType	      "DataType"
+    }
+    ElementsDefaults {
+      RecordType	      "DataTypeElements"
+    }
+    NumDataTypes	    17
+    DataType {
+      Id		      0
+      RecordIdx		      [0]
+    }
+    DataType {
+      Id		      1
+      RecordIdx		      [1]
+    }
+    DataType {
+      Id		      2
+      RecordIdx		      [2]
+    }
+    DataType {
+      Id		      3
+      RecordIdx		      [3]
+    }
+    DataType {
+      Id		      4
+      RecordIdx		      [4]
+    }
+    DataType {
+      Id		      5
+      RecordIdx		      [5]
+    }
+    DataType {
+      Id		      6
+      RecordIdx		      [6]
+    }
+    DataType {
+      Id		      7
+      RecordIdx		      [7]
+    }
+    DataType {
+      Id		      8
+      RecordIdx		      [8]
+    }
+    DataType {
+      Id		      9
+      RecordIdx		      [9]
+    }
+    DataType {
+      Id		      10
+      RecordIdx		      [10]
+    }
+    DataType {
+      Id		      11
+      RecordIdx		      [11]
+    }
+    DataType {
+      Id		      12
+      RecordIdx		      [12]
+    }
+    DataType {
+      Id		      13
+      RecordIdx		      [13]
+    }
+    DataType {
+      Id		      14
+      RecordIdx		      [14]
+    }
+    DataType {
+      Id		      15
+      RecordIdx		      [15]
+    }
+    DataType {
+      Id		      16
+      RecordIdx		      [16]
+    }
+  }
+  Solver		  FixedStepDiscrete
+  SolverType		  FixedStep
+  StartTime		  0.0
+  StopTime		  10.0
+  Subsystem {
+    Name		    "<Root>/PS-Simulink Converter"
+    SLName		    "<Root>/PS-Simulink\nConverter"
+  }
+  Subsystem {
+    Name		    "<Root>/PS-Simulink Converter1"
+    SLName		    "<Root>/PS-Simulink\nConverter1"
+  }
+  Subsystem {
+    Name		    "<Root>/Simulink-PS Converter"
+    SLName		    "<Root>/Simulink-PS\nConverter"
+  }
+  Subsystem {
+    Name		    "<Root>/Solver Configuration"
+    SLName		    "<Root>/Solver\nConfiguration"
+  }
+  Subsystem {
+    Name		    "<S1>/EVAL_KEY"
+  }
+  Subsystem {
+    Name		    "<S2>/EVAL_KEY"
+  }
+  Subsystem {
+    Name		    "<S3>/EVAL_KEY"
+  }
+  Subsystem {
+    Name		    "<S4>/EVAL_KEY"
+  }
+  ExprCommentInfoDefaults {
+    SysIdxList		    []
+    BlkIdxList		    []
+    PortIdxList		    []
+  }
+  ExprCommentSrcIdxDefaults {
+    SysIdx		    -1
+    BlkIdx		    -1
+    PortIdx		    -1
+  }
+  BlockDefaults {
+    UserDefinedRWork	    0
+    UserDefinedIWork	    0
+    UserDefinedPWork	    0
+    NumRWorkDefines	    -1
+    NumIWorkDefines	    -1
+    NumPWorkDefines	    -1
+    RecordType		    "Block"
+    InMask		    no
+    ExecuteBlockFcns	    1
+    UseTLC		    0
+    AccessesDataThatPreservesDims 0
+    DeletedInIR		    0
+    AlgebraicLoopId	    0
+    PortBasedSampleTimes    no
+    ContStates		    [0,0,0]
+    ModeVector		    [0,-1]
+    RWork		    [0,-1]
+    IWork		    [0,-1]
+    PWork		    [0,-1]
+    DiscStates		    [0,-1]
+    MassMatrixPr	    [0,-1]
+    NumDWork		    0
+    NumNonsampledZCs	    0
+    ZCEvents		    [0,0]
+    NumBlkZcRecs	    0
+    RollRegions		    []
+    RollRegionTypes	    []
+    NumDataInputPorts	    0
+    NumControlInputPorts    0
+    NumDataOutputPorts	    1
+    Parameters		    [0,0]
+    Description		    []
+    PolySpaceStartComment   []
+    PolySpaceEndComment	    []
+    ReducedBlocksConnected  []
+    HaveBlockComment	    0
+    InFixptMode		    0
+    GrSrc		    [-1, -1]
+    NeedOutputsFcnInMdlStart 0
+    AsyncSfcn		    0
+    TriggeredBlockConstantSampleTimePorts []
+    HasSymbolicDims	    0
+    OutputBlockFcnIdx	    -1
+    HasLocalSolver	    no
+    LocalSolverInputCompensationMode 0
+    LocalSolverOutputCompensationMode 0
+  }
+  NumSystems		  1
+  tSS_LONG		  -2147483648
+  tSS_ULONG		  -2147483645
+  tSS_LONG_LONG		  -2147483644
+  tSS_ULONG_LONG	  -2147483643
+  tSS_VOID		  -2147483647
+  tSS_SIZET		  -2147483646
+  tSS_UINTEGER		  -2147483642
+  tSS_CHAR		  -2147483641
+  tSS_UCHAR		  -2147483640
+  tSS_TIME		  -2147483639
+  tSS_DOUBLE		  0
+  tSS_SINGLE		  1
+  tSS_INT8		  2
+  tSS_UINT8		  3
+  tSS_INT16		  4
+  tSS_UINT16		  5
+  tSS_INT32		  6
+  tSS_UINT32		  7
+  tSS_BOOLEAN		  8
+  tSS_FCN_CALL		  9
+  tSS_INTEGER		  10
+  tSS_POINTER		  11
+  tSS_ACTION		  12
+  tSS_TIMER_UINT32_PAIR	  13
+  tSS_INVALID_DATA_TYPE_ID -10
+  BlockHierarchyMap {
+    Subsystem {
+      Name		      "<Root>"
+      Block {
+	Name			"<Root>/pwm_in_x"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/enc_vel_out_x"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/enc_pos_out_x"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/PS-Simulink Converter"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/PS-Simulink Converter1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Simulink-PS Converter"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Solver Configuration"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Gain"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Quantizer"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Controlled Voltage Source"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/DC Motor"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Electrical Reference"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Gear Box"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Ideal Rotational Motion Sensor"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Ideal Translational Motion Sensor"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Mass"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Mechanical Rotational Reference"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Mechanical Rotational Reference1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Mechanical Translational Reference"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Mechanical Translational Reference1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Translational Damper"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Translational Damper1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Translational Spring"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Wheel and Axle"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<Root>/PS-Simulink\nConverter"
+      Block {
+	Name			"<S1>/EVAL_KEY"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<Root>/PS-Simulink\nConverter1"
+      Block {
+	Name			"<S2>/EVAL_KEY"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<Root>/Simulink-PS\nConverter"
+      Block {
+	Name			"<S3>/EVAL_KEY"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<Root>/Solver\nConfiguration"
+      Block {
+	Name			"<S4>/EVAL_KEY"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/EVAL_KEY"
+    }
+    Subsystem {
+      Name		      "<S2>/EVAL_KEY"
+    }
+    Subsystem {
+      Name		      "<S3>/EVAL_KEY"
+    }
+    Subsystem {
+      Name		      "<S4>/EVAL_KEY"
+      Block {
+	Name			"<S8>/INPUT_1_1_1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S8>/OUTPUT_1_0"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S8>/STATE_1"
+	UserData {
+	}
+      }
+    }
+  }
+  DWorkDefaults {
+    RecordType		    "BlockDWork"
+  }
+  ParameterDefaults {
+    RecordType		    "BlockParameter"
+    Tunable		    no
+  }
+  DataInputPortDefaults {
+    RecordType		    "DataInputPort"
+  }
+  DataOutputPortDefaults {
+    RecordType		    "DataOutputPort"
+  }
+  SampleTimeDefaults {
+    NonInlinedModelWideEvent -1
+  }
+  SampleTime {
+    TID			    0
+  }
+  ModelIsLinearlyImplicit no
+  GenUtilsSrcInSharedLocation 0
+  SystemDefaults {
+    CurrentTID		    -1
+  }
+  System {
+    SystemIdx		    0
+    Name		    "<Root>"
+    Type		    "root"
+    FileNameOwnerIdx	    0
+    SystemNamespaceFlag	    0
+    SysName		    ""
+    NumBlocks		    2
+    UserData {
+    }
+    Block {
+      Type		      Outport
+      Name		      "<Root>/enc_pos_out_x"
+      TLCBlockSID	      "machine_x:28"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 0]
+      BlockIdx		      [0, 0, 0]
+      ExecuteBlockFcns	      0
+      UserData {
+      }
+    }
+    Block {
+      Type		      Outport
+      Name		      "<Root>/enc_vel_out_x"
+      TLCBlockSID	      "machine_x:27"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 1]
+      BlockIdx		      [0, 0, 1]
+      ExecuteBlockFcns	      0
+      UserData {
+      }
+    }
+  }
+  UserData {
+  }
+}

@@ -1,0 +1,1383 @@
+CompiledModel {
+  Name			  "machine_z"
+  OrigName		  "machine_z"
+  PrmModelName		  SLDataModelName(machine_z)
+  IsPreCodeGenPhase	  1
+  ModelReferenceTargetType "NONE"
+  HasSimStructVars	  0
+  MaxNumSignalsSupportedInFromWorkspaceBlock 100
+  ExternalInputs {
+    ExternalInputDefaults {
+      RecordType	      "ExternalInput"
+    }
+    NumExternalInputs	    1
+    ExternalInput {
+      ExternalInputIdx	      0
+      RecordIdx		      [0]
+    }
+  }
+  ExternalOutputs {
+    ExternalOutputDefaults {
+      RecordType	      "ExternalOutput"
+    }
+    NumExternalOutputs	    1
+    ExternalOutput {
+      ExternalOutputIdx	      0
+      RecordIdx		      [0]
+    }
+  }
+  DataTypes {
+    DataTypeDefaults {
+      RecordType	      "DataType"
+    }
+    ElementsDefaults {
+      RecordType	      "DataTypeElements"
+    }
+    NumDataTypes	    17
+    DataType {
+      Id		      0
+      RecordIdx		      [0]
+    }
+    DataType {
+      Id		      1
+      RecordIdx		      [1]
+    }
+    DataType {
+      Id		      2
+      RecordIdx		      [2]
+    }
+    DataType {
+      Id		      3
+      RecordIdx		      [3]
+    }
+    DataType {
+      Id		      4
+      RecordIdx		      [4]
+    }
+    DataType {
+      Id		      5
+      RecordIdx		      [5]
+    }
+    DataType {
+      Id		      6
+      RecordIdx		      [6]
+    }
+    DataType {
+      Id		      7
+      RecordIdx		      [7]
+    }
+    DataType {
+      Id		      8
+      RecordIdx		      [8]
+    }
+    DataType {
+      Id		      9
+      RecordIdx		      [9]
+    }
+    DataType {
+      Id		      10
+      RecordIdx		      [10]
+    }
+    DataType {
+      Id		      11
+      RecordIdx		      [11]
+    }
+    DataType {
+      Id		      12
+      RecordIdx		      [12]
+    }
+    DataType {
+      Id		      13
+      RecordIdx		      [13]
+    }
+    DataType {
+      Id		      14
+      RecordIdx		      [14]
+    }
+    DataType {
+      Id		      15
+      RecordIdx		      [15]
+    }
+    DataType {
+      Id		      16
+      RecordIdx		      [16]
+    }
+  }
+  Solver		  FixedStepDiscrete
+  SolverType		  FixedStep
+  StartTime		  0.0
+  StopTime		  10.0
+  Subsystem {
+    Name		    "<Root>/PID Controller"
+  }
+  Subsystem {
+    Name		    "<Root>/PS-Simulink Converter"
+    SLName		    "<Root>/PS-Simulink\nConverter"
+  }
+  Subsystem {
+    Name		    "<Root>/Simulink-PS Converter"
+    SLName		    "<Root>/Simulink-PS\nConverter"
+  }
+  Subsystem {
+    Name		    "<Root>/Simulink-PS Converter1"
+    SLName		    "<Root>/Simulink-PS\nConverter1"
+  }
+  Subsystem {
+    Name		    "<Root>/Solver Configuration1"
+    SLName		    "<Root>/Solver\nConfiguration1"
+  }
+  Subsystem {
+    Name		    "<S1>/Anti-windup"
+  }
+  Subsystem {
+    Name		    "<S1>/D Gain"
+  }
+  Subsystem {
+    Name		    "<S1>/External Derivative"
+  }
+  Subsystem {
+    Name		    "<S1>/Filter"
+  }
+  Subsystem {
+    Name		    "<S1>/Filter ICs"
+  }
+  Subsystem {
+    Name		    "<S1>/I Gain"
+  }
+  Subsystem {
+    Name		    "<S1>/Ideal P Gain"
+  }
+  Subsystem {
+    Name		    "<S1>/Ideal P Gain Fdbk"
+  }
+  Subsystem {
+    Name		    "<S1>/Integrator"
+  }
+  Subsystem {
+    Name		    "<S1>/Integrator ICs"
+  }
+  Subsystem {
+    Name		    "<S1>/N Copy"
+  }
+  Subsystem {
+    Name		    "<S1>/N Gain"
+  }
+  Subsystem {
+    Name		    "<S1>/P Copy"
+  }
+  Subsystem {
+    Name		    "<S1>/Parallel P Gain"
+  }
+  Subsystem {
+    Name		    "<S1>/Reset Signal"
+  }
+  Subsystem {
+    Name		    "<S1>/Saturation"
+  }
+  Subsystem {
+    Name		    "<S1>/Saturation Fdbk"
+  }
+  Subsystem {
+    Name		    "<S1>/Sum"
+  }
+  Subsystem {
+    Name		    "<S1>/Sum Fdbk"
+  }
+  Subsystem {
+    Name		    "<S1>/Tracking Mode"
+  }
+  Subsystem {
+    Name		    "<S1>/Tracking Mode Sum"
+  }
+  Subsystem {
+    Name		    "<S1>/Tsamp - Integral"
+  }
+  Subsystem {
+    Name		    "<S1>/Tsamp - Ngain"
+  }
+  Subsystem {
+    Name		    "<S1>/postSat Signal"
+  }
+  Subsystem {
+    Name		    "<S1>/preInt Signal"
+  }
+  Subsystem {
+    Name		    "<S1>/preSat Signal"
+  }
+  Subsystem {
+    Name		    "<S6>/Disc. Clamping Parallel"
+  }
+  Subsystem {
+    Name		    "<S32>/Dead Zone"
+  }
+  Subsystem {
+    Name		    "<S33>/Enabled"
+  }
+  Subsystem {
+    Name		    "<S7>/Internal Parameters"
+  }
+  Subsystem {
+    Name		    "<S8>/Error"
+  }
+  Subsystem {
+    Name		    "<S9>/Disc. Forward Euler Filter"
+  }
+  Subsystem {
+    Name		    "<S10>/Internal IC - Filter"
+  }
+  Subsystem {
+    Name		    "<S11>/Internal Parameters"
+  }
+  Subsystem {
+    Name		    "<S12>/Passthrough"
+  }
+  Subsystem {
+    Name		    "<S13>/Disabled"
+  }
+  Subsystem {
+    Name		    "<S14>/Discrete"
+  }
+  Subsystem {
+    Name		    "<S15>/Internal IC"
+  }
+  Subsystem {
+    Name		    "<S16>/Disabled"
+  }
+  Subsystem {
+    Name		    "<S17>/Internal Parameters"
+  }
+  Subsystem {
+    Name		    "<S18>/Disabled"
+  }
+  Subsystem {
+    Name		    "<S19>/Internal Parameters"
+  }
+  Subsystem {
+    Name		    "<S20>/Disabled"
+  }
+  Subsystem {
+    Name		    "<S21>/Enabled"
+  }
+  Subsystem {
+    Name		    "<S22>/Disabled"
+  }
+  Subsystem {
+    Name		    "<S23>/Sum_PID"
+  }
+  Subsystem {
+    Name		    "<S24>/Disabled"
+  }
+  Subsystem {
+    Name		    "<S25>/Disabled"
+  }
+  Subsystem {
+    Name		    "<S26>/Passthrough"
+  }
+  Subsystem {
+    Name		    "<S27>/TsSignalSpecification"
+  }
+  Subsystem {
+    Name		    "<S28>/Passthrough"
+  }
+  Subsystem {
+    Name		    "<S29>/Forward_Path"
+  }
+  Subsystem {
+    Name		    "<S30>/Internal PreInt"
+  }
+  Subsystem {
+    Name		    "<S31>/Forward_Path"
+  }
+  Subsystem {
+    Name		    "<S2>/EVAL_KEY"
+  }
+  Subsystem {
+    Name		    "<S3>/EVAL_KEY"
+  }
+  Subsystem {
+    Name		    "<S4>/EVAL_KEY"
+  }
+  Subsystem {
+    Name		    "<S5>/EVAL_KEY"
+  }
+  ExprCommentInfoDefaults {
+    SysIdxList		    []
+    BlkIdxList		    []
+    PortIdxList		    []
+  }
+  ExprCommentSrcIdxDefaults {
+    SysIdx		    -1
+    BlkIdx		    -1
+    PortIdx		    -1
+  }
+  BlockDefaults {
+    UserDefinedRWork	    0
+    UserDefinedIWork	    0
+    UserDefinedPWork	    0
+    NumRWorkDefines	    -1
+    NumIWorkDefines	    -1
+    NumPWorkDefines	    -1
+    RecordType		    "Block"
+    InMask		    no
+    ExecuteBlockFcns	    1
+    UseTLC		    0
+    AccessesDataThatPreservesDims 0
+    DeletedInIR		    0
+    AlgebraicLoopId	    0
+    PortBasedSampleTimes    no
+    ContStates		    [0,0,0]
+    ModeVector		    [0,-1]
+    RWork		    [0,-1]
+    IWork		    [0,-1]
+    PWork		    [0,-1]
+    DiscStates		    [0,-1]
+    MassMatrixPr	    [0,-1]
+    NumDWork		    0
+    NumNonsampledZCs	    0
+    ZCEvents		    [0,0]
+    NumBlkZcRecs	    0
+    RollRegions		    []
+    RollRegionTypes	    []
+    NumDataInputPorts	    0
+    NumControlInputPorts    0
+    NumDataOutputPorts	    1
+    Parameters		    [0,0]
+    Description		    []
+    PolySpaceStartComment   []
+    PolySpaceEndComment	    []
+    ReducedBlocksConnected  []
+    HaveBlockComment	    0
+    InFixptMode		    0
+    GrSrc		    [-1, -1]
+    NeedOutputsFcnInMdlStart 0
+    AsyncSfcn		    0
+    TriggeredBlockConstantSampleTimePorts []
+    HasSymbolicDims	    0
+    OutputBlockFcnIdx	    -1
+    HasLocalSolver	    no
+    LocalSolverInputCompensationMode 0
+    LocalSolverOutputCompensationMode 0
+  }
+  NumSystems		  1
+  tSS_LONG		  -2147483648
+  tSS_ULONG		  -2147483645
+  tSS_LONG_LONG		  -2147483644
+  tSS_ULONG_LONG	  -2147483643
+  tSS_VOID		  -2147483647
+  tSS_SIZET		  -2147483646
+  tSS_UINTEGER		  -2147483642
+  tSS_CHAR		  -2147483641
+  tSS_UCHAR		  -2147483640
+  tSS_TIME		  -2147483639
+  tSS_DOUBLE		  0
+  tSS_SINGLE		  1
+  tSS_INT8		  2
+  tSS_UINT8		  3
+  tSS_INT16		  4
+  tSS_UINT16		  5
+  tSS_INT32		  6
+  tSS_UINT32		  7
+  tSS_BOOLEAN		  8
+  tSS_FCN_CALL		  9
+  tSS_INTEGER		  10
+  tSS_POINTER		  11
+  tSS_ACTION		  12
+  tSS_TIMER_UINT32_PAIR	  13
+  tSS_INVALID_DATA_TYPE_ID -10
+  BlockHierarchyMap {
+    Subsystem {
+      Name		      "<Root>"
+      Block {
+	Name			"<Root>/step_z_in"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/enc_pos_z"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/PID Controller"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/PS-Simulink Converter"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Simulink-PS Converter"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Simulink-PS Converter1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Solver Configuration1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Gravity * mass"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Gain"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Quantizer"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Rate Limiter"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Sum"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Ideal Force Source"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Ideal Rotational Motion Sensor"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Ideal Torque Source"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Inertia"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Leadscrew"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Mass"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Mechanical Rotational Reference"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Mechanical Rotational Reference2"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Mechanical Translational Reference"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Rotational Damper"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Rotational Spring"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/Unit Delay"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<Root>/PID Controller"
+      Block {
+	Name			"<S1>/Anti-windup"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/D Gain"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/External Derivative"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Filter"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Filter ICs"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/I Gain"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Ideal P Gain"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Ideal P Gain Fdbk"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Integrator"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Integrator ICs"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/N Copy"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/N Gain"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/P Copy"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/PID Compensator Formula"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Parallel P Gain"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Reset Signal"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Saturation"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Saturation Fdbk"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Sum"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Sum Fdbk"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Tracking Mode"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Tracking Mode Sum"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Tsamp - Integral"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/Tsamp - Ngain"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/postSat Signal"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/preInt Signal"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/preSat Signal"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<Root>/PS-Simulink\nConverter"
+      Block {
+	Name			"<S2>/EVAL_KEY"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<Root>/Simulink-PS\nConverter"
+      Block {
+	Name			"<S3>/EVAL_KEY"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<Root>/Simulink-PS\nConverter1"
+      Block {
+	Name			"<S4>/EVAL_KEY"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<Root>/Solver\nConfiguration1"
+      Block {
+	Name			"<S5>/EVAL_KEY"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Anti-windup"
+      Block {
+	Name			"<S6>/Disc. Clamping Parallel"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/D Gain"
+      Block {
+	Name			"<S7>/Internal Parameters"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/External Derivative"
+      Block {
+	Name			"<S8>/Error"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Filter"
+      Block {
+	Name			"<S9>/Disc. Forward Euler Filter"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Filter ICs"
+      Block {
+	Name			"<S10>/Internal IC - Filter"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/I Gain"
+      Block {
+	Name			"<S11>/Internal Parameters"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Ideal P Gain"
+      Block {
+	Name			"<S12>/Passthrough"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Ideal P Gain Fdbk"
+      Block {
+	Name			"<S13>/Disabled"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Integrator"
+      Block {
+	Name			"<S14>/Discrete"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Integrator ICs"
+      Block {
+	Name			"<S15>/Internal IC"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/N Copy"
+      Block {
+	Name			"<S16>/Disabled"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/N Gain"
+      Block {
+	Name			"<S17>/Internal Parameters"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/P Copy"
+      Block {
+	Name			"<S18>/Disabled"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/PID Compensator Formula"
+    }
+    Subsystem {
+      Name		      "<S1>/Parallel P Gain"
+      Block {
+	Name			"<S19>/Internal Parameters"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Reset Signal"
+      Block {
+	Name			"<S20>/Disabled"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Saturation"
+      Block {
+	Name			"<S21>/Enabled"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Saturation Fdbk"
+      Block {
+	Name			"<S22>/Disabled"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Sum"
+      Block {
+	Name			"<S23>/Sum_PID"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Sum Fdbk"
+      Block {
+	Name			"<S24>/Disabled"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Tracking Mode"
+      Block {
+	Name			"<S25>/Disabled"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Tracking Mode Sum"
+      Block {
+	Name			"<S26>/Passthrough"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Tsamp - Integral"
+      Block {
+	Name			"<S27>/TsSignalSpecification"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/Tsamp - Ngain"
+      Block {
+	Name			"<S28>/Passthrough"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/postSat Signal"
+      Block {
+	Name			"<S29>/Forward_Path"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/preInt Signal"
+      Block {
+	Name			"<S30>/Internal PreInt"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/preSat Signal"
+      Block {
+	Name			"<S31>/Forward_Path"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S2>/EVAL_KEY"
+    }
+    Subsystem {
+      Name		      "<S3>/EVAL_KEY"
+    }
+    Subsystem {
+      Name		      "<S4>/EVAL_KEY"
+    }
+    Subsystem {
+      Name		      "<S5>/EVAL_KEY"
+      Block {
+	Name			"<S63>/INPUT_1_1_1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S63>/INPUT_2_1_1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S63>/OUTPUT_1_0"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S63>/STATE_1"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S6>/Disc. Clamping Parallel"
+      Block {
+	Name			"<S32>/Dead Zone"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/Clamping_zero"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/Constant"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/Constant1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/Constant2"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/Constant3"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/Constant4"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/AND3"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/Equal1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/Relational Operator"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/fix for DT propagation issue"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/fix for DT propagation issue1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/Switch"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/Switch1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S32>/Switch2"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S7>/Internal Parameters"
+      Block {
+	Name			"<S35>/Derivative Gain"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S8>/Error"
+    }
+    Subsystem {
+      Name		      "<S9>/Disc. Forward Euler Filter"
+      Block {
+	Name			"<S37>/Filter"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S37>/SumD"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S10>/Internal IC - Filter"
+    }
+    Subsystem {
+      Name		      "<S11>/Internal Parameters"
+      Block {
+	Name			"<S39>/Integral Gain"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S12>/Passthrough"
+    }
+    Subsystem {
+      Name		      "<S13>/Disabled"
+    }
+    Subsystem {
+      Name		      "<S14>/Discrete"
+      Block {
+	Name			"<S42>/Integrator"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S15>/Internal IC"
+    }
+    Subsystem {
+      Name		      "<S16>/Disabled"
+    }
+    Subsystem {
+      Name		      "<S17>/Internal Parameters"
+      Block {
+	Name			"<S45>/Filter Coefficient"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S18>/Disabled"
+    }
+    Subsystem {
+      Name		      "<S19>/Internal Parameters"
+      Block {
+	Name			"<S47>/Proportional Gain"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S20>/Disabled"
+    }
+    Subsystem {
+      Name		      "<S21>/Enabled"
+      Block {
+	Name			"<S49>/Saturation"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S22>/Disabled"
+    }
+    Subsystem {
+      Name		      "<S23>/Sum_PID"
+      Block {
+	Name			"<S51>/Sum"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S24>/Disabled"
+    }
+    Subsystem {
+      Name		      "<S25>/Disabled"
+    }
+    Subsystem {
+      Name		      "<S26>/Passthrough"
+    }
+    Subsystem {
+      Name		      "<S27>/TsSignalSpecification"
+    }
+    Subsystem {
+      Name		      "<S28>/Passthrough"
+    }
+    Subsystem {
+      Name		      "<S29>/Forward_Path"
+    }
+    Subsystem {
+      Name		      "<S30>/Internal PreInt"
+    }
+    Subsystem {
+      Name		      "<S31>/Forward_Path"
+    }
+    Subsystem {
+      Name		      "<S32>/Dead Zone"
+      Block {
+	Name			"<S33>/Enabled"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S33>/Enabled"
+      Block {
+	Name			"<S34>/DeadZone"
+	UserData {
+	}
+      }
+    }
+  }
+  DWorkDefaults {
+    RecordType		    "BlockDWork"
+  }
+  ParameterDefaults {
+    RecordType		    "BlockParameter"
+    Tunable		    no
+  }
+  DataInputPortDefaults {
+    RecordType		    "DataInputPort"
+  }
+  DataOutputPortDefaults {
+    RecordType		    "DataOutputPort"
+  }
+  SampleTimeDefaults {
+    NonInlinedModelWideEvent -1
+  }
+  SampleTime {
+    TID			    0
+  }
+  ModelIsLinearlyImplicit no
+  GenUtilsSrcInSharedLocation 0
+  SystemDefaults {
+    CurrentTID		    -1
+  }
+  System {
+    SystemIdx		    0
+    Name		    "<Root>"
+    Type		    "root"
+    FileNameOwnerIdx	    0
+    SystemNamespaceFlag	    0
+    SysName		    ""
+    NumBlocks		    8
+    UserData {
+    }
+    Block {
+      Type		      Constant
+      Name		      "<Root>/Gravity * mass"
+      TLCBlockSID	      "machine_z:16"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 0]
+      BlockIdx		      [0, 0, 0]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[0, 0, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[0, 0, 0]
+	Value			[30.0]
+	String			"30"
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+    Block {
+      Type		      Outport
+      Name		      "<Root>/enc_pos_z"
+      TLCBlockSID	      "machine_z:25"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 1]
+      BlockIdx		      [0, 0, 1]
+      ExecuteBlockFcns	      0
+      UserData {
+      }
+    }
+    Block {
+      Type		      Constant
+      Name		      "<S32>/Clamping_zero"
+      TLCBlockSID	      "machine_z:29:4030"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 2]
+      BlockIdx		      [0, 0, 2]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[0, 2, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[0, 2, 0]
+	Value			[0.0]
+	String			"0"
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+    Block {
+      Type		      Constant
+      Name		      "<S32>/Constant"
+      TLCBlockSID	      "machine_z:29:3944"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 3]
+      BlockIdx		      [0, 0, 3]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[0, 3, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[0, 3, 0]
+	Value			[1]
+	String			""
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+    Block {
+      Type		      Constant
+      Name		      "<S32>/Constant2"
+      TLCBlockSID	      "machine_z:29:3945"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 4]
+      BlockIdx		      [0, 0, 4]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[0, 4, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[0, 4, 0]
+	Value			[-1]
+	String			""
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+    Block {
+      Type		      Constant
+      Name		      "<S32>/Constant3"
+      TLCBlockSID	      "machine_z:29:3947"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 5]
+      BlockIdx		      [0, 0, 5]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[0, 5, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[0, 5, 0]
+	Value			[1]
+	String			""
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+    Block {
+      Type		      Constant
+      Name		      "<S32>/Constant4"
+      TLCBlockSID	      "machine_z:29:3948"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 6]
+      BlockIdx		      [0, 0, 6]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[0, 6, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[0, 6, 0]
+	Value			[-1]
+	String			""
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+    Block {
+      Type		      Constant
+      Name		      "<S32>/Constant1"
+      TLCBlockSID	      "machine_z:29:655"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 7]
+      BlockIdx		      [0, 0, 7]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[0, 7, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[0, 7, 0]
+	Value			[0.0]
+	String			"0"
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+  }
+  UserData {
+  }
+}

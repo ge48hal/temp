@@ -1,0 +1,21 @@
+﻿{
+    "source_url":  "https://github.com/DEDALUS-5x/machine-model",
+    "clone_url":  "https://github.com/DEDALUS-5x/machine-model.git",
+    "full_name":  "DEDALUS-5x/machine-model",
+    "default_branch":  "main",
+    "license":  "",
+    "downloaded_at":  "2026-05-17T17:56:54Z",
+    "local_source_root":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\DEDALUS-5x__machine-model",
+    "original_model_path":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\DEDALUS-5x__machine-model\\machine_z.slx",
+    "original_codegen_output":  "C:\\Users\\jerrypark\\hspmodels\\cg\\b3be248736aa\\aurix_tc4x_ppu_ert",
+    "slbuild_success":  "1",
+    "generated_code":  "1",
+    "code_file_count":  44,
+    "metadata_file_count":  7,
+    "ppu_marker_count":  9,
+    "metaware_marker_count":  25,
+    "o3_marker_count":  0,
+    "vector_marker_count":  28,
+    "error_id":  "",
+    "message":  ""
+}

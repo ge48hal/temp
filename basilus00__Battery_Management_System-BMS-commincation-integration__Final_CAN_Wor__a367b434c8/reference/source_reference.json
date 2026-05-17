@@ -1,0 +1,21 @@
+﻿{
+    "source_url":  "https://github.com/basilus00/Battery_Management_System-BMS-commincation-integration",
+    "clone_url":  "https://github.com/basilus00/Battery_Management_System-BMS-commincation-integration.git",
+    "full_name":  "basilus00/Battery_Management_System-BMS-commincation-integration",
+    "default_branch":  "main",
+    "license":  "",
+    "downloaded_at":  "2026-05-17T18:04:46Z",
+    "local_source_root":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\basilus00__Battery_Management_System-BMS-commincation-integration",
+    "original_model_path":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\basilus00__Battery_Management_System-BMS-commincation-integration\\Final_CAN_Work\\BMS_System.slx",
+    "original_codegen_output":  "C:\\Users\\jerrypark\\hspmodels\\cg\\edf7db5d7fa6\\aurix_tc4x_ppu_ert",
+    "slbuild_success":  "0",
+    "generated_code":  "1",
+    "code_file_count":  16,
+    "metadata_file_count":  21,
+    "ppu_marker_count":  9,
+    "metaware_marker_count":  75,
+    "o3_marker_count":  0,
+    "vector_marker_count":  84,
+    "error_id":  "vnt:vntblks:startError",
+    "message":  "Error using cpp_feval_wrapper | Unable to query hardware information for the selected CAN channel object. | The model contains no CAN configuration block for the device MathWorks Virtual 1 (Channel 2). Please use the \u0027CAN Configuration\u0027 block from the Vehicle Network Toolbox | block library to configure MathWorks Virtual 1 (Channel 2)."
+}

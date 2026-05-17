@@ -1,0 +1,21 @@
+﻿{
+    "source_url":  "https://github.com/KantikaAscendas/Workshop-EmbeddedAI-with-MBD",
+    "clone_url":  "https://github.com/KantikaAscendas/Workshop-EmbeddedAI-with-MBD.git",
+    "full_name":  "KantikaAscendas/Workshop-EmbeddedAI-with-MBD",
+    "default_branch":  "master",
+    "license":  "",
+    "downloaded_at":  "2026-05-17T17:49:23Z",
+    "local_source_root":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\KantikaAscendas__Workshop-EmbeddedAI-with-MBD",
+    "original_model_path":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\KantikaAscendas__Workshop-EmbeddedAI-with-MBD\\my_model.slx",
+    "original_codegen_output":  "C:\\Users\\jerrypark\\hspmodels\\cg\\2a9c7da317a3\\aurix_tc4x_ppu_ert",
+    "slbuild_success":  "1",
+    "generated_code":  "1",
+    "code_file_count":  10,
+    "metadata_file_count":  7,
+    "ppu_marker_count":  9,
+    "metaware_marker_count":  25,
+    "o3_marker_count":  0,
+    "vector_marker_count":  28,
+    "error_id":  "",
+    "message":  ""
+}

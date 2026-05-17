@@ -1,0 +1,21 @@
+﻿{
+    "source_url":  "https://github.com/abanobsameh2100-cloud/Final_Tasks-in-simulink-model",
+    "clone_url":  "https://github.com/abanobsameh2100-cloud/Final_Tasks-in-simulink-model.git",
+    "full_name":  "abanobsameh2100-cloud/Final_Tasks-in-simulink-model",
+    "default_branch":  "main",
+    "license":  "",
+    "downloaded_at":  "2026-05-17T18:15:41Z",
+    "local_source_root":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\abanobsameh2100-cloud__Final_Tasks-in-simulink-model",
+    "original_model_path":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\abanobsameh2100-cloud__Final_Tasks-in-simulink-model\\LoocupTable_EX.slx",
+    "original_codegen_output":  "C:\\Users\\jerrypark\\hspmodels\\cg\\7588acc1ed7d\\aurix_tc4x_ppu_ert",
+    "slbuild_success":  "1",
+    "generated_code":  "1",
+    "code_file_count":  9,
+    "metadata_file_count":  7,
+    "ppu_marker_count":  9,
+    "metaware_marker_count":  25,
+    "o3_marker_count":  0,
+    "vector_marker_count":  28,
+    "error_id":  "",
+    "message":  ""
+}

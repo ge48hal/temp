@@ -1,0 +1,9 @@
+ert_main.o
+fadec_limit_logic.o
+rtGetInf.o
+rtGetNaN.o
+rt_nonfinite.o
+ARCTimerScheduler.o
+IfxClock.o
+ppuHelper.o
+MW_PPU_SCHEDULER.o

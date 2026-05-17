@@ -1,0 +1,701 @@
+CompiledModel {
+  Name			  "my_model"
+  OrigName		  "my_model"
+  PrmModelName		  SLDataModelName(my_model)
+  IsPreCodeGenPhase	  1
+  ModelReferenceTargetType "NONE"
+  HasSimStructVars	  0
+  MaxNumSignalsSupportedInFromWorkspaceBlock 100
+  ExternalInputs {
+    ExternalInputDefaults {
+      RecordType	      "ExternalInput"
+    }
+    NumExternalInputs	    1
+    ExternalInput {
+      ExternalInputIdx	      0
+      RecordIdx		      [0]
+    }
+  }
+  ExternalOutputs {
+    ExternalOutputDefaults {
+      RecordType	      "ExternalOutput"
+    }
+    NumExternalOutputs	    1
+    ExternalOutput {
+      ExternalOutputIdx	      0
+      RecordIdx		      [0]
+    }
+  }
+  DataTypes {
+    DataTypeDefaults {
+      RecordType	      "DataType"
+    }
+    ElementsDefaults {
+      RecordType	      "DataTypeElements"
+    }
+    NumDataTypes	    17
+    DataType {
+      Id		      0
+      RecordIdx		      [0]
+    }
+    DataType {
+      Id		      1
+      RecordIdx		      [1]
+    }
+    DataType {
+      Id		      2
+      RecordIdx		      [2]
+    }
+    DataType {
+      Id		      3
+      RecordIdx		      [3]
+    }
+    DataType {
+      Id		      4
+      RecordIdx		      [4]
+    }
+    DataType {
+      Id		      5
+      RecordIdx		      [5]
+    }
+    DataType {
+      Id		      6
+      RecordIdx		      [6]
+    }
+    DataType {
+      Id		      7
+      RecordIdx		      [7]
+    }
+    DataType {
+      Id		      8
+      RecordIdx		      [8]
+    }
+    DataType {
+      Id		      9
+      RecordIdx		      [9]
+    }
+    DataType {
+      Id		      10
+      RecordIdx		      [10]
+    }
+    DataType {
+      Id		      11
+      RecordIdx		      [11]
+    }
+    DataType {
+      Id		      12
+      RecordIdx		      [12]
+    }
+    DataType {
+      Id		      13
+      RecordIdx		      [13]
+    }
+    DataType {
+      Id		      14
+      RecordIdx		      [14]
+    }
+    DataType {
+      Id		      15
+      RecordIdx		      [15]
+    }
+    DataType {
+      Id		      16
+      RecordIdx		      [16]
+    }
+  }
+  Solver		  FixedStepDiscrete
+  SolverType		  FixedStep
+  StartTime		  0.0
+  StopTime		  10.0
+  Subsystem {
+    Name		    "<Root>/my_model"
+  }
+  Subsystem {
+    Name		    "<S1>/fc_"
+  }
+  Subsystem {
+    Name		    "<S1>/fc_1_"
+  }
+  Subsystem {
+    Name		    "<S1>/re_lu_1"
+  }
+  Subsystem {
+    Name		    "<S2>/BiasAddition"
+  }
+  Subsystem {
+    Name		    "<S2>/OutputDataType"
+  }
+  Subsystem {
+    Name		    "<S2>/Reshape"
+  }
+  Subsystem {
+    Name		    "<S5>/Add"
+  }
+  Subsystem {
+    Name		    "<S6>/PassThrough"
+  }
+  Subsystem {
+    Name		    "<S7>/Reshape"
+  }
+  Subsystem {
+    Name		    "<S3>/BiasAddition"
+  }
+  Subsystem {
+    Name		    "<S3>/OutputDataType"
+  }
+  Subsystem {
+    Name		    "<S3>/Reshape"
+  }
+  Subsystem {
+    Name		    "<S11>/Add"
+  }
+  Subsystem {
+    Name		    "<S12>/PassThrough"
+  }
+  Subsystem {
+    Name		    "<S13>/Reshape"
+  }
+  ExprCommentInfoDefaults {
+    SysIdxList		    []
+    BlkIdxList		    []
+    PortIdxList		    []
+  }
+  ExprCommentSrcIdxDefaults {
+    SysIdx		    -1
+    BlkIdx		    -1
+    PortIdx		    -1
+  }
+  BlockDefaults {
+    UserDefinedRWork	    0
+    UserDefinedIWork	    0
+    UserDefinedPWork	    0
+    NumRWorkDefines	    -1
+    NumIWorkDefines	    -1
+    NumPWorkDefines	    -1
+    RecordType		    "Block"
+    InMask		    no
+    ExecuteBlockFcns	    1
+    UseTLC		    0
+    AccessesDataThatPreservesDims 0
+    DeletedInIR		    0
+    AlgebraicLoopId	    0
+    PortBasedSampleTimes    no
+    ContStates		    [0,0,0]
+    ModeVector		    [0,-1]
+    RWork		    [0,-1]
+    IWork		    [0,-1]
+    PWork		    [0,-1]
+    DiscStates		    [0,-1]
+    MassMatrixPr	    [0,-1]
+    NumDWork		    0
+    NumNonsampledZCs	    0
+    ZCEvents		    [0,0]
+    NumBlkZcRecs	    0
+    RollRegions		    []
+    RollRegionTypes	    []
+    NumDataInputPorts	    0
+    NumControlInputPorts    0
+    NumDataOutputPorts	    1
+    Parameters		    [0,0]
+    Description		    []
+    PolySpaceStartComment   []
+    PolySpaceEndComment	    []
+    ReducedBlocksConnected  []
+    HaveBlockComment	    0
+    InFixptMode		    0
+    GrSrc		    [-1, -1]
+    NeedOutputsFcnInMdlStart 0
+    AsyncSfcn		    0
+    TriggeredBlockConstantSampleTimePorts []
+    HasSymbolicDims	    0
+    OutputBlockFcnIdx	    -1
+    HasLocalSolver	    no
+    LocalSolverInputCompensationMode 0
+    LocalSolverOutputCompensationMode 0
+  }
+  NumSystems		  4
+  tSS_LONG		  -2147483648
+  tSS_ULONG		  -2147483645
+  tSS_LONG_LONG		  -2147483644
+  tSS_ULONG_LONG	  -2147483643
+  tSS_VOID		  -2147483647
+  tSS_SIZET		  -2147483646
+  tSS_UINTEGER		  -2147483642
+  tSS_CHAR		  -2147483641
+  tSS_UCHAR		  -2147483640
+  tSS_TIME		  -2147483639
+  tSS_DOUBLE		  0
+  tSS_SINGLE		  1
+  tSS_INT8		  2
+  tSS_UINT8		  3
+  tSS_INT16		  4
+  tSS_UINT16		  5
+  tSS_INT32		  6
+  tSS_UINT32		  7
+  tSS_BOOLEAN		  8
+  tSS_FCN_CALL		  9
+  tSS_INTEGER		  10
+  tSS_POINTER		  11
+  tSS_ACTION		  12
+  tSS_TIMER_UINT32_PAIR	  13
+  tSS_INVALID_DATA_TYPE_ID -10
+  BlockHierarchyMap {
+    Subsystem {
+      Name		      "<Root>"
+      Block {
+	Name			"<Root>/input_2"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/out1"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<Root>/my_model"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<Root>/my_model"
+      Block {
+	Name			"<S1>/fc_"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/fc_1_"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S1>/re_lu_1"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/fc_"
+      Block {
+	Name			"<S2>/BiasAddition"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S2>/OutputDataType"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S2>/Reshape"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S2>/Bias"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S2>/Weights"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S2>/Matrix Multiply"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/fc_1_"
+      Block {
+	Name			"<S3>/BiasAddition"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S3>/OutputDataType"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S3>/Reshape"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S3>/Bias"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S3>/Weights"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S3>/Matrix Multiply"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S1>/re_lu_1"
+      Block {
+	Name			"<S4>/Constant"
+	UserData {
+	}
+      }
+      Block {
+	Name			"<S4>/Max"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S2>/BiasAddition"
+      Block {
+	Name			"<S5>/Add"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S2>/OutputDataType"
+      Block {
+	Name			"<S6>/PassThrough"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S2>/Reshape"
+      Block {
+	Name			"<S7>/Reshape"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S3>/BiasAddition"
+      Block {
+	Name			"<S11>/Add"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S3>/OutputDataType"
+      Block {
+	Name			"<S12>/PassThrough"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S3>/Reshape"
+      Block {
+	Name			"<S13>/Reshape"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S5>/Add"
+      Block {
+	Name			"<S8>/Add"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S6>/PassThrough"
+    }
+    Subsystem {
+      Name		      "<S7>/Reshape"
+    }
+    Subsystem {
+      Name		      "<S11>/Add"
+      Block {
+	Name			"<S14>/Add"
+	UserData {
+	}
+      }
+    }
+    Subsystem {
+      Name		      "<S12>/PassThrough"
+    }
+    Subsystem {
+      Name		      "<S13>/Reshape"
+    }
+  }
+  DWorkDefaults {
+    RecordType		    "BlockDWork"
+  }
+  ParameterDefaults {
+    RecordType		    "BlockParameter"
+    Tunable		    no
+  }
+  DataInputPortDefaults {
+    RecordType		    "DataInputPort"
+  }
+  DataOutputPortDefaults {
+    RecordType		    "DataOutputPort"
+  }
+  SampleTimeDefaults {
+    NonInlinedModelWideEvent -1
+  }
+  SampleTime {
+    TID			    0
+  }
+  ModelIsLinearlyImplicit no
+  GenUtilsSrcInSharedLocation 0
+  SystemDefaults {
+    CurrentTID		    -1
+  }
+  System {
+    SystemIdx		    0
+    Name		    "<S1>/fc_"
+    Type		    "atomic"
+    FileNameOwnerIdx	    3
+    SystemNamespaceFlag	    0
+    SysName		    "S2"
+    NumBlocks		    2
+    UserData {
+    }
+    Block {
+      Type		      Constant
+      Name		      "<S2>/Weights"
+      TLCBlockSID	      "my_model:2:223"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 0]
+      BlockIdx		      [0, 0, 0]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0:639]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[0, 0, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[0, 0, 0]
+	Value			SLData(0)
+	String			""
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+    Block {
+      Type		      Constant
+      Name		      "<S2>/Bias"
+      TLCBlockSID	      "my_model:2:222"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [0, 1]
+      BlockIdx		      [0, 0, 1]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0:127]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[0, 1, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[0, 1, 0]
+	Value			SLData(1)
+	String			""
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+  }
+  System {
+    SystemIdx		    1
+    Name		    "<S1>/fc_1_"
+    Type		    "atomic"
+    FileNameOwnerIdx	    3
+    SystemNamespaceFlag	    0
+    SysName		    "S3"
+    NumBlocks		    2
+    UserData {
+    }
+    Block {
+      Type		      Constant
+      Name		      "<S3>/Weights"
+      TLCBlockSID	      "my_model:4:223"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [1, 0]
+      BlockIdx		      [1, 1, 0]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0:127]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[1, 0, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[1, 0, 0]
+	Value			SLData(2)
+	String			""
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+    Block {
+      Type		      Constant
+      Name		      "<S3>/Bias"
+      TLCBlockSID	      "my_model:4:222"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [1, 1]
+      BlockIdx		      [1, 1, 1]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[1, 1, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[1, 1, 0]
+	Value			[0.019692957401275635]
+	String			""
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+  }
+  System {
+    SystemIdx		    2
+    Name		    "<S1>/re_lu_1"
+    Type		    "atomic"
+    FileNameOwnerIdx	    3
+    SystemNamespaceFlag	    0
+    SysName		    "S4"
+    NumBlocks		    1
+    UserData {
+    }
+    Block {
+      Type		      Constant
+      Name		      "<S4>/Constant"
+      TLCBlockSID	      "my_model:3:212"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [2, 0]
+      BlockIdx		      [2, 2, 0]
+      ExecuteBlockFcns	      0
+      TID		      constant
+      firstEntryOfTsMapIsGCD  yes
+      RollRegions	      [0]
+      NumDataInputPorts	      0
+      NumDataOutputPorts      1
+      DataOutputPort {
+	RecordIdx		[2, 0, 0]
+      }
+      NumDWork		      0
+      Parameters	      [1]
+      Parameter {
+	Name			"Value"
+	RecordIdx		[2, 0, 0]
+	Value			[0.0]
+	String			"0"
+      }
+      Value		      Parameter[0]
+      UserData {
+      }
+    }
+  }
+  System {
+    SystemIdx		    3
+    Name		    "<Root>"
+    Type		    "root"
+    FileNameOwnerIdx	    3
+    SystemNamespaceFlag	    0
+    SysName		    ""
+    NumBlocks		    4
+    UserData {
+    }
+    Block {
+      Type		      SubSystem
+      Name		      "<S1>/fc_"
+      TLCBlockSID	      "my_model:2"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [3, 0]
+      BlockIdx		      [3, 0, 0]
+      ExecuteBlockFcns	      0
+      SubsystemParamSettings {
+	SystemIdx		0
+      }
+      NeedElapseTime	      0
+      UserData {
+      }
+    }
+    Block {
+      Type		      SubSystem
+      Name		      "<S1>/re_lu_1"
+      TLCBlockSID	      "my_model:3"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [3, 1]
+      BlockIdx		      [3, 2, 1]
+      ExecuteBlockFcns	      0
+      SubsystemParamSettings {
+	SystemIdx		2
+      }
+      NeedElapseTime	      0
+      UserData {
+      }
+    }
+    Block {
+      Type		      SubSystem
+      Name		      "<S1>/fc_1_"
+      TLCBlockSID	      "my_model:4"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [3, 2]
+      BlockIdx		      [3, 1, 2]
+      ExecuteBlockFcns	      0
+      SubsystemParamSettings {
+	SystemIdx		1
+      }
+      NeedElapseTime	      0
+      UserData {
+      }
+    }
+    Block {
+      Type		      Outport
+      Name		      "<Root>/out1"
+      TLCBlockSID	      "my_model:5"
+      RecordType	      "CompiledBlock"
+      RecordIdx		      [3, 3]
+      BlockIdx		      [3, 3, 3]
+      ExecuteBlockFcns	      0
+      UserData {
+      }
+    }
+  }
+  UserData {
+  }
+}

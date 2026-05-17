@@ -1,0 +1,21 @@
+﻿{
+    "source_url":  "https://github.com/thippeswammy/MatlabModels",
+    "clone_url":  "https://github.com/thippeswammy/MatlabModels.git",
+    "full_name":  "thippeswammy/MatlabModels",
+    "default_branch":  "main",
+    "license":  "",
+    "downloaded_at":  "2026-05-17T18:15:14Z",
+    "local_source_root":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\thippeswammy__MatlabModels",
+    "original_model_path":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\thippeswammy__MatlabModels\\CarBehavioralModelling\\dashboard\\Car10.slx",
+    "original_codegen_output":  "C:\\Users\\jerrypark\\hspmodels\\cg\\0df8a32b0cc9\\aurix_tc4x_ppu_ert",
+    "slbuild_success":  "1",
+    "generated_code":  "1",
+    "code_file_count":  9,
+    "metadata_file_count":  7,
+    "ppu_marker_count":  9,
+    "metaware_marker_count":  25,
+    "o3_marker_count":  0,
+    "vector_marker_count":  28,
+    "error_id":  "",
+    "message":  ""
+}

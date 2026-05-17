@@ -1,0 +1,21 @@
+﻿{
+    "source_url":  "https://github.com/Srideep/CFM-LEAP-LEGO-Engine-FADEC-Control",
+    "clone_url":  "https://github.com/Srideep/CFM-LEAP-LEGO-Engine-FADEC-Control.git",
+    "full_name":  "Srideep/CFM-LEAP-LEGO-Engine-FADEC-Control",
+    "default_branch":  "master",
+    "license":  "",
+    "downloaded_at":  "2026-05-17T18:22:12Z",
+    "local_source_root":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\Srideep__CFM-LEAP-LEGO-Engine-FADEC-Control",
+    "original_model_path":  "C:\\Users\\jerrypark\\hspmodels\\raw\\github\\Srideep__CFM-LEAP-LEGO-Engine-FADEC-Control\\Modeling\\fadec_limit_logic.slx",
+    "original_codegen_output":  "C:\\Users\\jerrypark\\hspmodels\\cg\\7dec9c0d1269\\aurix_tc4x_ppu_ert",
+    "slbuild_success":  "1",
+    "generated_code":  "1",
+    "code_file_count":  15,
+    "metadata_file_count":  7,
+    "ppu_marker_count":  9,
+    "metaware_marker_count":  25,
+    "o3_marker_count":  0,
+    "vector_marker_count":  28,
+    "error_id":  "",
+    "message":  ""
+}
